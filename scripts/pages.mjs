@@ -73,6 +73,7 @@ h3{font-style:normal;font-size:17px;line-height:1.35;margin:0 0 8px}
 .num-idx{font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);border-radius:7px;height:30px;display:flex;align-items:center;justify-content:center}
 .num-item p{margin:4px 0 0;color:var(--ink-2);font-size:14px}
 .table-wrap{width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.cb-card .table-wrap{border:none;border-radius:8px}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 th{background:var(--tray);font-size:12px;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-2)}
